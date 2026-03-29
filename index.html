@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOYTEK | Mobile Accessories and Toys</title>
+    <meta
+      name="description"
+      content="JOYTEK is an online tech store for mobile accessories, gadgets, and toys with a built-in product manager."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <div class="brand-lockup">
+            <div class="brand-badge">JT</div>
+            <div>
+              <p class="eyebrow">Smart gadgets. Fun finds. Fast delivery.</p>
+              <a class="brand-name" href="#home">JOYTEK</a>
+            </div>
+          </div>
+          <div class="utility-links">
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#admin">Admin</a>
+            <button class="cart-pill" id="cartButton" type="button">
+              Cart <span id="cartCount">0</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <nav class="main-nav">
+        <div class="container nav-inner">
+          <form class="search-bar" id="searchForm">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search JOYTEK deals, accessories, toys, and gadgets"
+              aria-label="Search products"
+            />
+            <button type="submit">Search</button>
+          </form>
+          <div class="nav-meta">
+            <span>Daily deals</span>
+            <span>Buyer protection</span>
+            <span>New arrivals every week</span>
+          </div>
+        </div>
+      </nav>
+
+      <main id="home">
+        <section class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow accent">Marketplace Edition</p>
+              <h1>Professional tech shopping for accessories, gadgets, and toys.</h1>
+              <p class="hero-text">
+                JOYTEK now feels like a full online marketplace with packed product shelves, bold
+                campaign areas, and admin tools to manage a serious-looking catalog from one place.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#products">Shop now</a>
+                <a class="btn btn-secondary" href="#admin">Admin login</a>
+              </div>
+              <div class="stats-row">
+                <article>
+                  <strong>64</strong>
+                  <span>Sheet products loaded</span>
+                </article>
+                <article>
+                  <strong>8</strong>
+                  <span>Active product categories</span>
+                </article>
+                <article>
+                  <strong>Admin</strong>
+                  <span>Manage stock and listings</span>
+                </article>
+              </div>
+            </div>
+
+            <div class="hero-panel">
+              <div class="promo-card promo-card-main">
+                <p>Big campaign</p>
+                <h2>Tech finds under Rs. 5,000</h2>
+                <span>Chargers, earbuds, RGB gadgets, toy bundles, and fast-moving mobile essentials.</span>
+              </div>
+              <div class="promo-card promo-card-side">
+                <p>Top category</p>
+                <h3>Premium phone accessories</h3>
+              </div>
+              <div class="promo-card promo-card-side">
+                <p>Fast growth</p>
+                <h3>Giftable toys and fun gadgets</h3>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="market-strip">
+          <div class="container market-strip-inner">
+            <div class="market-chip">Fast chargers</div>
+            <div class="market-chip">Cases and covers</div>
+            <div class="market-chip">Wireless audio</div>
+            <div class="market-chip">Smart desk gadgets</div>
+            <div class="market-chip">RC toys</div>
+            <div class="market-chip">Gift bundles</div>
+            <div class="market-chip">Trending deals</div>
+          </div>
+        </section>
+
+        <section class="categories" id="categories">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow accent">Built for your niche</p>
+                <h2>Shop by category</h2>
+              </div>
+              <a href="#admin">Manage products</a>
+            </div>
+            <div class="category-grid">
+              <article class="category-card">
+                <span>01</span>
+                <h3>Phone cases</h3>
+                <p>Shockproof, premium, transparent, and designer covers.</p>
+              </article>
+              <article class="category-card">
+                <span>02</span>
+                <h3>Chargers</h3>
+                <p>Fast charging bricks, cables, adapters, and car kits.</p>
+              </article>
+              <article class="category-card">
+                <span>03</span>
+                <h3>Audio gear</h3>
+                <p>Wireless earbuds, speakers, gaming headsets, and mics.</p>
+              </article>
+              <article class="category-card">
+                <span>04</span>
+                <h3>Smart gadgets</h3>
+                <p>Watches, LED gear, mini tools, and cool desk tech.</p>
+              </article>
+              <article class="category-card">
+                <span>05</span>
+                <h3>Toys</h3>
+                <p>RC cars, educational toys, collectibles, and gifts.</p>
+              </article>
+              <article class="category-card">
+                <span>06</span>
+                <h3>Bundles</h3>
+                <p>Accessory packs and gift sets with better value.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="flash-sale" id="flash-sale">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow accent">Hot sellers</p>
+                <h2>Trending campaigns</h2>
+              </div>
+              <div class="countdown" aria-label="Highlights">
+                <span>HOT</span>
+                <span>NEW</span>
+                <span>DEAL</span>
+              </div>
+            </div>
+            <div class="sale-strip">
+              <article>
+                <strong>Rs. 2,950</strong>
+                <span>65W fast charger</span>
+              </article>
+              <article>
+                <strong>Rs. 4,990</strong>
+                <span>Wireless gaming headset</span>
+              </article>
+              <article>
+                <strong>Rs. 3,490</strong>
+                <span>RC stunt car</span>
+              </article>
+              <article>
+                <strong>Rs. 1,850</strong>
+                <span>MagSafe clear case</span>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="deal-zones">
+          <div class="container deal-zones-grid">
+            <article class="deal-zone">
+              <p class="eyebrow accent">Choice picks</p>
+              <h3>Best-rated mobile gear</h3>
+              <p>Cases, chargers, earbuds, stands, and power accessories that convert well.</p>
+            </article>
+            <article class="deal-zone">
+              <p class="eyebrow accent">Giftable items</p>
+              <h3>Toys and desk gadgets</h3>
+              <p>Build bundles that feel premium without needing a huge starting inventory.</p>
+            </article>
+            <article class="deal-zone">
+              <p class="eyebrow accent">Store growth</p>
+              <h3>Professional marketplace layout</h3>
+              <p>Use the admin dashboard below to add, edit, and organize your product lineup.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="products" id="products">
+          <div class="container">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow accent">Your live catalog</p>
+                <h2>Explore JOYTEK products</h2>
+              </div>
+              <p class="section-copy">
+                Products managed from the admin dashboard appear here automatically and stay saved in
+                your browser.
+              </p>
+            </div>
+            <div class="results-bar">
+              <p id="resultsSummary">Showing all JOYTEK products</p>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+          </div>
+        </section>
+
+        <section class="dashboard" id="admin">
+          <div class="container dashboard-grid">
+            <div class="dashboard-copy">
+              <p class="eyebrow accent">JOYTEK admin backend</p>
+              <h2>Login to manage products and your store dashboard</h2>
+              <p>
+                This admin area lets you sign in, add products, edit catalog details, and remove
+                items without touching code. For now, it runs as a browser-based backend starter.
+              </p>
+              <div class="seller-points admin-metrics" id="adminMetrics">
+                <article>
+                  <strong id="metricProducts">0</strong>
+                  <span>Products in catalog</span>
+                </article>
+                <article>
+                  <strong id="metricCategories">0</strong>
+                  <span>Active categories</span>
+                </article>
+                <article>
+                  <strong id="metricStatus">Locked</strong>
+                  <span>Admin access status</span>
+                </article>
+              </div>
+            </div>
+
+            <div class="dashboard-panel">
+              <div class="admin-auth" id="adminAuth">
+                <div class="auth-card">
+                  <p class="eyebrow accent">Admin login</p>
+                  <h3>Sign in to JOYTEK backend</h3>
+                  <form class="product-form" id="loginForm">
+                    <label>
+                      Username
+                      <input id="loginUsername" name="username" type="text" required />
+                    </label>
+
+                    <label>
+                      Password
+                      <input id="loginPassword" name="password" type="password" required />
+                    </label>
+
+                    <div class="form-actions">
+                      <button class="btn btn-primary" type="submit">Login</button>
+                    </div>
+                    <p class="form-note" id="loginStatus">Use the admin credentials to unlock management.</p>
+                  </form>
+                </div>
+              </div>
+
+              <div class="admin-panel is-hidden" id="adminPanel">
+                <div class="admin-toolbar">
+                  <div>
+                    <p class="eyebrow accent">Backend controls</p>
+                    <h3>Catalog manager</h3>
+                  </div>
+                  <button class="btn btn-secondary" id="logoutButton" type="button">Logout</button>
+                </div>
+
+                <form class="product-form" id="productForm">
+                  <input id="editingProductId" name="editingProductId" type="hidden" />
+
+                  <label>
+                    Product name
+                    <input id="productName" name="productName" type="text" required />
+                  </label>
+
+                  <label>
+                    Category
+                    <select id="productCategory" name="productCategory" required>
+                      <option value="Cables">Cables</option>
+                      <option value="Audio Gear">Audio Gear</option>
+                      <option value="Car Accessories">Car Accessories</option>
+                      <option value="Chargers">Chargers</option>
+                      <option value="Phone Accessories">Phone Accessories</option>
+                      <option value="Power Banks">Power Banks</option>
+                      <option value="Smart Gadgets">Smart Gadgets</option>
+                      <option value="Wearables">Wearables</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Price in LKR
+                    <input id="productPrice" name="productPrice" type="number" min="0" required />
+                  </label>
+
+                  <label>
+                    Old price in LKR
+                    <input id="productOldPrice" name="productOldPrice" type="number" min="0" />
+                  </label>
+
+                  <label>
+                    Short description
+                    <textarea id="productDescription" name="productDescription" rows="4" required></textarea>
+                  </label>
+
+                  <label>
+                    Image URL
+                    <input
+                      id="productImage"
+                      name="productImage"
+                      type="url"
+                      placeholder="https://example.com/product.jpg"
+                      required
+                    />
+                  </label>
+
+                  <label>
+                    Badge text
+                    <input
+                      id="productBadge"
+                      name="productBadge"
+                      type="text"
+                      placeholder="New, Best Seller, Hot Deal"
+                    />
+                  </label>
+
+                  <div class="form-actions">
+                    <button class="btn btn-primary" id="saveProductButton" type="submit">Save product</button>
+                    <button class="btn btn-secondary" id="clearFormButton" type="button">Clear form</button>
+                    <button class="btn btn-secondary" id="resetProductsButton" type="button">
+                      Reset demo products
+                    </button>
+                  </div>
+                  <p class="form-note" id="formStatus">Ready to manage your JOYTEK catalog.</p>
+                </form>
+
+                <div class="inventory-table-wrap">
+                  <div class="inventory-head">
+                    <h3>Inventory</h3>
+                    <p id="inventorySummary">0 products</p>
+                  </div>
+                  <div class="inventory-table" id="inventoryTable"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
